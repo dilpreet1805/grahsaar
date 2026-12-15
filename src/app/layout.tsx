@@ -11,7 +11,7 @@ const mukta = Mukta({
 const notoSerif = Noto_Serif({
   subsets: ["latin"],
   weight: ["400","700"],
-  variable: "--fonto-nato-serif",
+  variable: "--font-noto-serif",
 });
 
 export const metadata: Metadata = {

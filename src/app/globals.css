@@ -11,6 +11,8 @@
   --color-line: #E7E1D3;
   --color-muted: #6B5A5C;
   --animate-orbit: orbit 24s linear infinite;
+  --color-field: #D9D2C3;     /* input borders */
+  --color-on-brand: #F2DADD;  /* soft text on maroon */
 }
 
 @keyframes orbit {

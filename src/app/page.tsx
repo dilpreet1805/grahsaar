@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Logo from "@/components/Logo";
 
 export default function Home() {
@@ -7,9 +8,9 @@ export default function Home() {
         <Logo size={120} animated/>
         <h1 className="font-serif text-4xl font-bold text-brand">Grahsaar</h1>
         <p className="text-muted">Your planets, read plainly</p>
-        <span className="rounded-full bg-brand-tint px-3 py-1 text-sm text-gold-text">
-           Phase 0 · setup done
-        </span>
+        <Link href="/start" className="mt-2 rounded-xl bg-brand px-6 py-3 font-medium text-white">
+          Make my kundli
+        </Link>
       </div>
     </main>
   );
